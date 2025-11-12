@@ -1,6 +1,7 @@
 # Short Responses
 
 For this short response assignment, aim to write a response with the following qualities (your instructor will give you feedback on these areas):
+
 - [] Addresses all parts of the prompt
 - [] Accurately uses relevant technical terminology
 - [] Is free of grammar and spelling mistakes (double check with grammarly!)
@@ -17,8 +18,7 @@ How would you explain to a budding developer what the drawbacks of using factory
 
 ## Response 1
 
-
----
+`Classes` make it **_faster_** and easier than `factory functions` as they **waste data**. The methods for each instance **do not reference** the same function in memory. Every new instance has a new method created everytime instead of classes where you can just define a method into a class once and it will apply to each new instance created
 
 ## Prompt 2
 
@@ -26,8 +26,7 @@ Explain what factors you should consider when deciding to make a property/method
 
 ## Response 2
 
-
----
+The factors you should consider are do you want the information to be **private**? are you working with sensitive data or information that should not be updated by anyone? For example if I'm working at a company that has public auctions for different products, i would want any product information to be public, therefore no using a private property. On the other hand lets say to use this site you needed to log in, there I would have a `class` that holds new `instances` where their password is `private`.
 
 ## Prompt 3
 
@@ -35,7 +34,7 @@ Explain what factors you should consider when deciding to make a property/method
 
 ## Response 3
 
----
+Using a similar example above if I wanted every auction posted onto the site to start at a certain price, i could have the static method or property start at a certain number for each listing that is posted. A `static property` is used when you want that property to apply to every single instance of that class created
 
 ## Prompt 4
 
@@ -56,3 +55,6 @@ class Vault {
 Identify what the mistake is, explain why it is a problem, and suggest a way to fix it.
 
 ## Response 4
+
+the mistake in this code is that we arent creating a **copy** of the array in `listSecrets()` its a problem because then you could alter the private array directly,
+to fix this you would need to return a copy, a common way is to use the spread operator as so `return [...this.#secrets]`
